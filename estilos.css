@@ -1,0 +1,252 @@
+/* Reset básico y estilos globales */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333;
+    background-color: #f5f5f0;
+}
+
+/* ========== BARRA DE NAVEGACIÓN ========== */
+.navbar {
+    background-color: #1a3c4a;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.nav-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    color: white;
+    font-size: 1.5rem;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 1px;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+.nav-menu li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+    padding: 0.5rem 0;
+}
+
+.nav-menu li a:hover {
+    color: #ffd966;
+    border-bottom: 2px solid #ffd966;
+}
+
+/* ========== HERO / ENCABEZADO ========== */
+.hero {
+    background: linear-gradient(135deg, #2c5f6e, #1a3c4a);
+    color: white;
+    text-align: center;
+    padding: 4rem 2rem;
+    margin-bottom: 2rem;
+}
+
+.hero h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    opacity: 0.9;
+}
+
+/* ========== SECCIONES GENERALES ========== */
+.seccion {
+    max-width: 1000px;
+    margin: 0 auto 3rem auto;
+    padding: 0 2rem;
+}
+
+.seccion-titulo {
+    font-size: 2rem;
+    color: #1a3c4a;
+    border-left: 5px solid #ff9900;
+    padding-left: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+/* ========== ARTÍCULOS ========== */
+.articulo {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.articulo:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.articulo-imagen img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    display: block;
+}
+
+.articulo-contenido {
+    padding: 1.5rem;
+}
+
+.articulo-contenido h3 {
+    color: #1a3c4a;
+    font-size: 1.5rem;
+    margin-bottom: 0.75rem;
+}
+
+.articulo-contenido p {
+    color: #555;
+    line-height: 1.7;
+}
+
+/* ========== PIE DE PÁGINA Y REDES SOCIALES ========== */
+.footer {
+    background-color: #1a3c4a;
+    color: white;
+    text-align: center;
+    padding: 2rem 1rem;
+    margin-top: 3rem;
+}
+
+.footer-contenido p {
+    margin-bottom: 1rem;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin: 1.5rem 0;
+}
+
+.btn-red {
+    display: inline-block;
+    padding: 0.7rem 1.5rem;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: all 0.3s;
+    color: white;
+}
+
+.social-fb {
+    background-color: #3b5998;
+}
+
+.social-fb:hover {
+    background-color: #2d4373;
+    transform: scale(1.05);
+}
+
+.social-tw {
+    background-color: #1da1f2;
+}
+
+.social-tw:hover {
+    background-color: #0c85d0;
+    transform: scale(1.05);
+}
+
+.social-ig {
+    background: linear-gradient(45deg, #f09433, #d62976, #962fbf);
+}
+
+.social-ig:hover {
+    opacity: 0.9;
+    transform: scale(1.05);
+}
+
+.social-yt {
+    background-color: #ff0000;
+}
+
+.social-yt:hover {
+    background-color: #cc0000;
+    transform: scale(1.05);
+}
+
+.copyright {
+    font-size: 0.85rem;
+    opacity: 0.7;
+    margin-top: 1rem;
+}
+
+/* ========== RESPONSIVE ========== */
+@media (max-width: 768px) {
+    .nav-container {
+        flex-direction: column;
+        gap: 0.8rem;
+    }
+
+    .nav-menu {
+        gap: 1.2rem;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 1.8rem;
+    }
+
+    .seccion-titulo {
+        font-size: 1.6rem;
+    }
+
+    .articulo-contenido h3 {
+        font-size: 1.3rem;
+    }
+
+    .btn-red {
+        padding: 0.5rem 1rem;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .seccion {
+        padding: 0 1rem;
+    }
+
+    .articulo-imagen img {
+        height: 180px;
+    }
+
+    .redes-sociales {
+        gap: 0.7rem;
+    }
+
+    .btn-red {
+        padding: 0.4rem 0.9rem;
+        font-size: 0.8rem;
+    }
+}
